@@ -1,0 +1,27 @@
+import java.util.Random;
+
+public class Main {
+    public static void main(String[] args) {
+
+        String name = ("Aiza is soooo cool");
+
+        // for loop
+
+        for (int i = 1 ; i <= 25; i++) {
+           Random rand = new Random();
+
+           // print only if the random number is between 1 to 5
+
+            int generator = rand.nextInt(11);
+            if ((generator > 0) && (generator < 5)){
+                System.out.println("matched" + " " + generator + " , "+ i);
+            }
+            else {
+                System.out.println("not matched" + " " + generator + " , "+ i);
+            }
+        }
+
+    }
+
+
+}
